@@ -3,7 +3,7 @@ name = "bolt-python-starter-template"
 version = "0.0.0"
 requires-python = ">=3.11"
 dependencies = [
-    "slack-bolt==1.30.0",
+    "slack-bolt==1.31.0",
 ]
 
 [project.optional-dependencies]
